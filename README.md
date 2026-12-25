@@ -21,9 +21,9 @@ Requirements:
 
 | Item | Quantity | Part number | Description | Unit Price (INR) | Total Price (INR) | Link | Notes |
 | :--- | :---: | :---: | :--- | :---: | :---: | :--- | :--- |
-| 1. Part 1 (`box`) | 1 | 1 | Threaded spike holder body with clips | 0 | 0 | N/A | Printed from filament spool below |
-| 2. Part 1 (`cap`) | 1 | 2 | screw-on lid with threads | 0 | 0 | N/A | Printed from filament spool below |
-| 3 | 1 | 3 | Pro-Range PETG-HS 1.75mm 3D Printing Filament 1kg Spool - Milk White | 799 | 799 | [Robu.in](https://robu.in/product/pro-range-petg-hs-175mm-3d-printing-filament-1kg-spool-milk-white/) | Single-spool price (1–4 qty) |
+| 1. Part 1  | 1 | 1 | Threaded spike holder body with clips | 0 | 0 | N/A | Printed from filament spool below |
+| 2. Part 1  | 1 | 2 | screw-on lid with threads | 0 | 0 | N/A | Printed from filament spool below |
+| 3 | 1 | 3 | Pro-Range PETG-HS 1.75mm 3D Printing Filament 1kg Spool - Milk White | 800 | 800 | [Robu.in](https://robu.in/product/pro-range-petg-hs-175mm-3d-printing-filament-1kg-spool-milk-white/) | Single-spool price (1–4 qty) |
 | **Total** | | | | | 800 | | |
 
 
